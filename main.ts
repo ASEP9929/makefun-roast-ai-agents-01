@@ -8,8 +8,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // better with a tab you meant to close. Fresh angle: hype confidence vs.
 // disposable follow-through — no hallucination/apology/job-stealing stock bits,
 // no named person or company, playful tone.
-const entry =
-  "Every AI agent has the swagger of a keynote speaker and the staying power of a browser tab you meant to close.";
+// Revision 3 (this session): verbs over nouns — "talks like" / "works like"
+// makes the contrast land faster, and "five minutes ago" adds a concrete,
+// relatable sting to the tab. Still one sentence, same fresh angle.
+const setup =
+  "Every AI agent talks like a keynote speaker and works like a browser tab";
+const entry = `${setup} you meant to close five minutes ago.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
